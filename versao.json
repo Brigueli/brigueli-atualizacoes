@@ -1,6 +1,6 @@
 {
-    "version":  "1.8.3.0",
-    "url":  "https://github.com/Brigueli/brigueli-atualizacoes/releases/download/v1.8.3/BrigueliOtimizador.exe",
-    "sha256":  "32A1F6C8BC62C217BE7649EA0DE0D7588E048F37AD7F7F45D76AB6468998CE3E",
-    "notes":  "Segurança das KEYs: respostas do servidor assinadas (programa ou proxy não consegue falsificar), KEY presa ao PC pelo Windows + placa-mãe, arquivo da KEY à prova de edição e bloqueio de quem fica chutando KEYs."
+    "version":  "1.8.4.0",
+    "url":  "https://github.com/Brigueli/brigueli-atualizacoes/releases/download/v1.8.4/BrigueliOtimizador.exe",
+    "sha256":  "D5288B80F1DCCD1493EDA05D0EDAC82A62FE116F9BB0022F5024B063D58557D5",
+    "notes":  "O aviso de atualização agora aparece toda vez que o Brigueli abre (antes podia demorar até 6 horas)."
 }
