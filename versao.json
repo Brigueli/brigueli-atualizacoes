@@ -1,6 +1,6 @@
 {
-    "version":  "1.8.2.0",
-    "url":  "https://github.com/Brigueli/brigueli-atualizacoes/releases/download/v1.8.2/BrigueliOtimizador.exe",
-    "sha256":  "4D229E91895D2D8C593DA24999B384C9E9C4D4CBC365E3B9D301564E398CC76B",
-    "notes":  "Atualização automática pelo GitHub com notificação do Windows. Versões aparecem no formato curto (1.8.2)."
+    "version":  "1.8.3.0",
+    "url":  "https://github.com/Brigueli/brigueli-atualizacoes/releases/download/v1.8.3/BrigueliOtimizador.exe",
+    "sha256":  "32A1F6C8BC62C217BE7649EA0DE0D7588E048F37AD7F7F45D76AB6468998CE3E",
+    "notes":  "Segurança das KEYs: respostas do servidor assinadas (programa ou proxy não consegue falsificar), KEY presa ao PC pelo Windows + placa-mãe, arquivo da KEY à prova de edição e bloqueio de quem fica chutando KEYs."
 }
