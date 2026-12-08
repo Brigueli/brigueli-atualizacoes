@@ -1,6 +1,6 @@
 {
-    "version":  "1.8.8.0",
-    "url":  "https://github.com/Brigueli/brigueli-atualizacoes/releases/download/v1.8.8/BrigueliOtimizador.exe",
-    "sha256":  "3AC4BCE22339FE50E15AE422BA7A8CFE97C98BC86866B953904385CD0FC3D049",
-    "notes":  "Visual novo com graficos e estatisticas: painel completo no Inicio (CPU, memoria, disco, placa de video, rede), resumos e graficos nas outras telas e correcao na tela de Drivers."
+    "version":  "1.8.9.0",
+    "url":  "https://github.com/Brigueli/brigueli-atualizacoes/releases/download/v1.8.9/BrigueliOtimizador.exe",
+    "sha256":  "DF293812859CAA4C0AA83E81364FF6FC9D9C4C454F89D4E5532413383629FF07",
+    "notes":  "Novo Otimizar tudo no Inicio: RAM, limpeza, energia, efeitos do Windows, DNS, TRIM e inicializacao, com previa do que vai acontecer e antes e depois medido. Abrir o atalho agora procura atualizacao na hora."
 }
