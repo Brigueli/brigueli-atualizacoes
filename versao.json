@@ -1,6 +1,6 @@
 {
-    "version":  "1.8.9.0",
-    "url":  "https://github.com/Brigueli/brigueli-atualizacoes/releases/download/v1.8.9/BrigueliOtimizador.exe",
-    "sha256":  "DF293812859CAA4C0AA83E81364FF6FC9D9C4C454F89D4E5532413383629FF07",
-    "notes":  "Novo Otimizar tudo no Inicio: RAM, limpeza, energia, efeitos do Windows, DNS, TRIM e inicializacao, com previa do que vai acontecer e antes e depois medido. Abrir o atalho agora procura atualizacao na hora."
+    "version":  "1.9.0.0",
+    "url":  "https://github.com/Brigueli/brigueli-atualizacoes/releases/download/v1.9.0/BrigueliOtimizador.exe",
+    "sha256":  "395B9D590E5B43FF1C4FF06D5A09AC8205570362A2A06A99AA8EF529EB9BEDF0",
+    "notes":  "Gravar enquanto trava no Diagnóstico, desfazer por sessão no Histórico, teste de FPS em 3 rodadas com mediana e variação, pacote ZIP com versão portátil e conferência da assinatura digital nas atualizações."
 }
