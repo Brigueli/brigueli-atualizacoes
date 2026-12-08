@@ -1,6 +1,6 @@
 {
-    "version":  "1.8.7.0",
-    "url":  "https://github.com/Brigueli/brigueli-atualizacoes/releases/download/v1.8.7/BrigueliOtimizador.exe",
-    "sha256":  "D4EDF7303CE8CE6A46B613C9BECED003DFC644C4B7E2B9413A6EF1A07DCA6FDF",
-    "notes":  "Corrige o app que nao abria quando ja estava escondido perto do relogio"
+    "version":  "1.8.8.0",
+    "url":  "https://github.com/Brigueli/brigueli-atualizacoes/releases/download/v1.8.8/BrigueliOtimizador.exe",
+    "sha256":  "3AC4BCE22339FE50E15AE422BA7A8CFE97C98BC86866B953904385CD0FC3D049",
+    "notes":  "Visual novo com graficos e estatisticas: painel completo no Inicio (CPU, memoria, disco, placa de video, rede), resumos e graficos nas outras telas e correcao na tela de Drivers."
 }
