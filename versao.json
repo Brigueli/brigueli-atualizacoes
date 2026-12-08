@@ -1,6 +1,6 @@
 {
-    "version":  "1.8.4.0",
-    "url":  "https://github.com/Brigueli/brigueli-atualizacoes/releases/download/v1.8.4/BrigueliOtimizador.exe",
-    "sha256":  "D5288B80F1DCCD1493EDA05D0EDAC82A62FE116F9BB0022F5024B063D58557D5",
-    "notes":  "O aviso de atualização agora aparece toda vez que o Brigueli abre (antes podia demorar até 6 horas)."
+    "version":  "1.8.5.0",
+    "url":  "https://github.com/Brigueli/brigueli-atualizacoes/releases/download/v1.8.5/BrigueliOtimizador.exe",
+    "sha256":  "4FD26EFD4EFA6938C5A768564D7F4D3F368B6ABE7012FCF4518249DA1616D7B9",
+    "notes":  "Controle pelo celular (Wi-Fi local): painel no celular com QR code"
 }
