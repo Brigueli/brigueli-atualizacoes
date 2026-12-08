@@ -1,6 +1,6 @@
 {
-    "version":  "1.8.6.0",
-    "url":  "https://github.com/Brigueli/brigueli-atualizacoes/releases/download/v1.8.6/BrigueliOtimizador.exe",
-    "sha256":  "7B887550AC55C54B071A75036AE6578E3E739DBE0F2264ECBC28431CBC03A396",
-    "notes":  "Controle pelo celular redesenhado: abas, graficos, ping, apps, energia e mais funcoes"
+    "version":  "1.8.7.0",
+    "url":  "https://github.com/Brigueli/brigueli-atualizacoes/releases/download/v1.8.7/BrigueliOtimizador.exe",
+    "sha256":  "D4EDF7303CE8CE6A46B613C9BECED003DFC644C4B7E2B9413A6EF1A07DCA6FDF",
+    "notes":  "Corrige o app que nao abria quando ja estava escondido perto do relogio"
 }
